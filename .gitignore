@@ -1,0 +1,17 @@
+# Ignore Android build folders
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+
+# Ignore app binaries
+*.apk
+*.aab
+
+# Ignore local config files
+local.properties
+
+# Ignore Mac/Windows system files
+.DS_Store
+Thumbs.db
